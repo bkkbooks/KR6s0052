@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6s0052/v1
+canonical_location: https://kanripo.org/bkk/KR6s0052/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 府君存惠傳
+  identifiers:
+    alt_id:
+    - T85n2860
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2860.xml
+    old_id: T85n2860
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0052_000.yaml, hash: 'sha256:215e11ff5118e621a83b94caf65c3900f3afc3590ba7b05466fdf8d118742481'}
+  - {seq: 1, filename: KR6s0052_001.yaml, hash: 'sha256:bd29557295d210b2050eda2a98375786504dfc87eaf6af4b2dda4213ae21e76d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0052_001.markers.yaml, hash: 'sha256:448e150066a9ac0523e08d58627236e6e08253f4f681367782a5528d8133e6a2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0052_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 894
+  label: 府君存惠傳
+  type: juan
+  level: 1
+hash: sha256:de8f64e909fed5aebf34ec1f21e70829da218eab6d853c42d7f2e2a0c6fdf234
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
