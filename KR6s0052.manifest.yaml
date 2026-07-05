@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0052_000.yaml, hash: 'sha256:215e11ff5118e621a83b94caf65c3900f3afc3590ba7b05466fdf8d118742481'}
-  - {seq: 1, filename: KR6s0052_001.yaml, hash: 'sha256:bd29557295d210b2050eda2a98375786504dfc87eaf6af4b2dda4213ae21e76d'}
+  - {seq: 1, filename: KR6s0052_001.yaml, hash: 'sha256:247e042106092b6620bd1a45452ec20f42f0f2a99417495dfe753213c61a3f2e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0052_001.markers.yaml, hash: 'sha256:448e150066a9ac0523e08d58627236e6e08253f4f681367782a5528d8133e6a2'}
+  - {seq: 0, role: markers, filename: assets/KR6s0052_000.markers.yaml, hash: 'sha256:96e14b422b9391c6f0e7a8463a3c20e51ce64028c7fc6f561da2ca9bdfd0dc15'}
+  - {seq: 1, role: markers, filename: assets/KR6s0052_001.markers.yaml, hash: 'sha256:a84dde58bb0792ddeda961ce08e4dbc54e55f222f30c026c99d47df0fcf156e7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 府君存惠傳
   type: juan
   level: 1
-hash: sha256:de8f64e909fed5aebf34ec1f21e70829da218eab6d853c42d7f2e2a0c6fdf234
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f973d0d1b1ba1217a3bbd6b7914e00a710166ee4898e40ae95185a7b76fca1af
 editions:
 - short: T
